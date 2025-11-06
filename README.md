@@ -21,7 +21,7 @@ A Python tool that draws YOLO-format bounding boxes on images with class labels.
 
 1. Clone this repository:
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/dheerajverma01/YOLO-Annotation-Visualizer.git
 cd Rough
 ```
 
@@ -36,10 +36,10 @@ Edit the paths in `Test.py` at the bottom of the file:
 
 ```python
 draw_yolo_boxes_on_folder(
-    images_folder=r"D:\cursor\Rough\images",
-    labels_folder=r"D:\cursor\Rough\labels",
-    output_folder=r"D:\cursor\Rough\output",
-    missed_folder=r"D:\cursor\Rough\missed",
+    images_folder=r"Rough\images",
+    labels_folder=r"Rough\labels",
+    output_folder=r"Rough\output",
+    missed_folder=r"Rough\missed",
     preview=False
 )
 ```
@@ -75,7 +75,4 @@ CLASS_NAMES = ["UP", "DTC", "UK"]
 - Images without labels copied to the `missed/` folder
 - Excel file (`image_classification_mapping.xlsx`) with classification summary
 
-## License
-
-[Add your license here]
 
